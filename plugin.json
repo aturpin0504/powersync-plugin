@@ -1,0 +1,14 @@
+{
+  "name": "powersync",
+  "displayName": "PowerSync",
+  "version": "1.0.0",
+  "description": "PowerSync integration with the official PowerSync documentation MCP server and agent skills for offline-first sync, schemas, and SDK setup.",
+  "author": "aturpin0504",
+  "homepage": "https://docs.powersync.com/tools/ai-tools",
+  "repository": "https://github.com/aturpin0504/powersync-plugin",
+  "suggestedPrompts": [
+    "Set up PowerSync in my app with Supabase",
+    "Help me write and validate PowerSync sync rules",
+    "Debug my local PowerSync SQLite sync status"
+  ]
+}
