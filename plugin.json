@@ -6,6 +6,7 @@
   "author": "aturpin0504",
   "homepage": "https://docs.powersync.com/tools/ai-tools",
   "repository": "https://github.com/aturpin0504/powersync-plugin",
+  "logo": "assets/logo.svg",
   "suggestedPrompts": [
     "Set up PowerSync in my app with Supabase",
     "Help me write and validate PowerSync sync rules",
