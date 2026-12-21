@@ -2,6 +2,20 @@
   "mcpServers": {
     "powersync-docs": {
       "url": "https://docs.powersync.com/mcp"
+    },
+    "powersync-cli": {
+      "command": "node",
+      "args": ["server/index.js"],
+      "env": {
+        "PS_ADMIN_TOKEN": "${PS_ADMIN_TOKEN}"
+      },
+      "variables": [
+        {
+          "name": "PS_ADMIN_TOKEN",
+          "title": "PowerSync Token (or 'local')",
+          "description": "Your PowerSync Personal Access Token, self-hosted API token, or 'local' for Docker."
+        }
+      ]
     }
   }
 }

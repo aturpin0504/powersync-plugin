@@ -2,14 +2,14 @@
   "name": "powersync",
   "displayName": "PowerSync",
   "version": "1.0.0",
-  "description": "PowerSync integration with the official PowerSync documentation MCP server and agent skills for offline-first sync, schemas, and SDK setup.",
+  "description": "PowerSync integration for Antigravity with the PowerSync Docs MCP, a local PowerSync CLI MCP server (Cloud, self-hosted, and local Docker), and official agent skills.",
   "author": "aturpin0504",
   "homepage": "https://docs.powersync.com/tools/ai-tools",
   "repository": "https://github.com/aturpin0504/powersync-plugin",
   "logo": "assets/logo.svg",
   "suggestedPrompts": [
+    "Check my PowerSync auth status and list my instances",
     "Set up PowerSync in my app with Supabase",
-    "Help me write and validate PowerSync sync rules",
-    "Debug my local PowerSync SQLite sync status"
+    "Deploy my PowerSync sync-config.yaml or start local Docker"
   ]
 }
